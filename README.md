@@ -12,6 +12,7 @@ Data analyst with 10 years in RF/RAN optimization (2G–5G). The site gathers my
 ## Projects featured
 
 - [LTE Congestion: Lost Traffic & Upgrade Priorities](https://github.com/Mohamed-Bennaji/lte-congestion-lost-traffic) – SQL, Python, scikit-learn
+- [Network Data Automation Toolkit](https://github.com/Mohamed-Bennaji/network-audit-toolkit) – Python, pandas, SciPy
 
 ## Contact
 
